@@ -1,7 +1,6 @@
 export default function App() {
   return (
     <div>
-      
       <div
         className="h-screen bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: "url('/img/hero.png')" }}
@@ -21,16 +20,22 @@ export default function App() {
         </div>
       </div>
 
-   
       <section className="py-12 sm:py-16 bg-gray-100 px-4">
+        <div className="max-w-6xl mx-auto text-center mb-10">
+          <h2 className="text-2xl sm:text-3xl font-bold text-green-700">
+            Featured Products
+          </h2>
+          <p className="text-gray-600 mt-2 text-sm sm:text-base">
+            Explore our range of pure and natural products
+          </p>
+        </div>
+
         <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
-          
           {products.map((item, i) => (
             <div
               key={i}
               className="bg-white rounded-lg shadow overflow-hidden text-center hover:shadow-lg transition"
             >
-              
               <div className="w-full aspect-square bg-gray-50 overflow-hidden">
                 <img
                   src={item.img}
@@ -40,9 +45,9 @@ export default function App() {
               </div>
 
               <div className="p-4">
-                <h2 className="text-green-700 font-bold text-lg">
+                <h3 className="text-green-700 font-bold text-lg">
                   {item.name}
-                </h2>
+                </h3>
 
                 <p className="text-xs sm:text-sm text-gray-600 mb-3">
                   Pure and natural, rich in flavour and nutrition.
@@ -57,7 +62,6 @@ export default function App() {
         </div>
       </section>
 
-
       <section
         className="py-16 sm:py-20 bg-cover bg-center relative px-4"
         style={{ backgroundImage: "url('/img/about1.png')" }}
@@ -65,8 +69,6 @@ export default function App() {
         <div className="absolute inset-0 bg-white/60"></div>
 
         <div className="relative z-10 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
-          
-          
           <div className="w-full">
             <img
               src="/img/about2.png"
@@ -99,7 +101,6 @@ export default function App() {
     </div>
   );
 }
-
 
 const products = [
   { name: "Ghee", img: "/img/ghee.png" },
